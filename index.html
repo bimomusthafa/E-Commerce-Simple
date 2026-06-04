@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumsumoo | Fresh Dessert in a Cup</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="assets/logo.png" alt="Sumsumoo">
+        </div>
+
+        <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#products">Produk</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <h1>Fresh Dessert in a Cup</h1>
+
+            <p>
+                Nikmati bubur sumsum tradisional dengan sentuhan modern yang unik.
+            </p>
+
+            <a href="#products" class="btn">
+            Pesan Sekarang
+        </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="assets/SUMO MANGGA.jpg" alt="">
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+
+        <h2>Tentang Sumsumoo</h2>
+
+        <p>
+            Sumsumoo merupakan brand dessert yang mengangkat makanan tradisional Indonesia menjadi produk yang lebih modern. Dengan konsep Fresh Dessert in a Cup, Sumsumoo menghadirkan pengalaman baru menikmati cita rasa bubur sumsum dengan rasa yang unik.
+        </p>
+
+    </section>
+
+    <!-- PRODUCTS -->
+
+    <section class="products" id="products">
+
+        <h2>Menu Favorit</h2>
+
+        <div class="product-grid">
+
+            <div class="card">
+
+                <img src="assets/SUMO MANGGA.jpg">
+
+                <h3>Sumo Mangga</h3>
+
+                <p class="price">
+                    Rp10.000
+                </p>
+
+                <button onclick="addToCart('Sumo Mangga',10000)">
+                Tambah
+            </button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="assets/SUMO NAGA.jpg">
+
+                <h3>Sumo Naga</h3>
+
+                <p class="price">
+                    Rp10.000
+                </p>
+
+                <button onclick="addToCart('Sumo Naga',10000)">
+                Tambah
+            </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CART -->
+
+    <div class="cart">
+
+        <h3>Keranjang</h3>
+
+        <div id="cart-items">
+
+        </div>
+
+        <h4 id="total">
+            Total: Rp0
+        </h4>
+
+        <button onclick="checkoutWA()">
+        Checkout WhatsApp
+    </button>
+
+    </div>
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+
+        <h2>Hubungi Kami</h2>
+
+        <p>
+            WhatsApp : 081283892325
+        </p>
+
+        <p>
+            Instagram : @sumsumoo
+        </p>
+
+    </section>
+
+    <footer>
+
+        © 2026 Sumsumoo
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
